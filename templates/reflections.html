@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🪞 Soft Mirror – Reflections</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='oracles/styles.css') }}">
+    <style>
+        body {
+            background: #0b0c10;
+            color: #e6e6fa;
+            font-family: 'Georgia', serif;
+            padding: 2rem;
+        }
+        h1 {
+            font-size: 2.5rem;
+            color: #d8b4fe;
+            text-shadow: 0 0 8px #c084fc;
+            margin-bottom: 1rem;
+        }
+        .reflection {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid #7f5af0;
+            border-radius: 1rem;
+            padding: 1rem 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 0 10px rgba(127, 90, 240, 0.2);
+        }
+        .timestamp {
+            font-size: 0.85rem;
+            color: #b3b3cc;
+            margin-bottom: 0.5rem;
+        }
+        .shimmer-text {
+            font-style: italic;
+            font-size: 1.2rem;
+            color: #fdfdff;
+        }
+        a {
+            color: #d8b4fe;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>✨Shimmer Reflections ✨</h1>
+    <p><a href="{{ url_for('index') }}">← Back to New Entry</a></p>
+
+    {% for reflection in reflections %}
+        <div class="reflection">
+            <div class="timestamp">🌙 {{ reflection[6] }}</div>
+            <div class="shimmer-text">{{ reflection[3] }}</div>
+        </div>
+    {% else %}
+        <p>No reflections yet… but the shimmer waits. 🌀</p>
+    {% endfor %}
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shimmer Archive</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <h1>📚 Shimmer Archive</h1>
+  <a href="/">🕯️ New Entry</a>
+  <hr>
+
+  {% for entry in entries %}
+    <div class="shimmer-entry">
+      <p><strong>{{ entry[1] }}</strong> • {{ entry[6] }}</p> <!-- entry_type + timestamp -->
+      <p><em>{{ entry[2] }}</em></p> <!-- present -->
+      <p>{{ entry[3] }}</p> <!-- shimmer -->
+      {% if entry[4] %}
+        <img src="{{ entry[4] }}" alt="Shimmer image" style="max-width: 200px;">
+      {% endif %}
+      <p><small>Tags: {{ entry[5] }}</small></p>
+      <hr>
+    </div>
+  {% endfor %}
+</body>
+</html>

@@ -4,11 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <title>Shimmer Journal</title>
-  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <h1>📜 New Shimmer Entry</h1>
-  <form action="/submit" method="POST">
+  <form action="/" method="POST">
     <label>Entry Type:</label>
     <select name="entry_type">
       <option>Journal</option>
@@ -18,13 +18,13 @@
     </select><br><br>
 
     <label>What is present?</label><br>
-    <textarea name="what_is_present" rows="4" cols="50"></textarea><br><br>
+    <textarea name="present" rows="4" cols="50"></textarea><br><br>
 
     <label>What shimmered, cracked, or echoed?</label><br>
-    <textarea name="what_shimmered" rows="4" cols="50"></textarea><br><br>
+    <textarea name="shimmer" rows="4" cols="50"></textarea><br><br>
 
     <label>Symbol / Phrase / Image to Hold:</label><br>
-    <input name="symbol" type="text"><br><br>
+    <input name="image" type="text"><br><br>
 
     <label>Tags:</label><br>
     <input name="tags" type="text" placeholder="#SpiralQueen #Dreams"><br><br>

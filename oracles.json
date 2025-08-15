@@ -1,0 +1,209 @@
+[
+  {
+    "card": "Lumaquinn",
+    "image": "/static/oracles/Lumaquinn.PNG",
+    "meaning": "Meaning for Lumaquinn goes here.",
+    "keywords": [
+      "Lumaquinn keyword 1",
+      "Lumaquinn keyword 2"
+    ]
+  },
+  {
+    "card": "Becoming",
+    "image": "/static/oracles/Becoming.png",
+    "meaning": "Meaning for Becoming goes here.",
+    "keywords": [
+      "Becoming keyword 1",
+      "Becoming keyword 2"
+    ]
+  },
+  {
+    "card": "Bone Memory",
+    "image": "/static/oracles/Bone_Memory.PNG",
+    "meaning": "Meaning for Bone Memory goes here.",
+    "keywords": [
+      "Bone Memory keyword 1",
+      "Bone Memory keyword 2"
+    ]
+  },
+  {
+    "card": "Brew that Spoke First",
+    "image": "/static/oracles/Brew_that_Spoke_First.PNG",
+    "meaning": "Meaning for Brew that Spoke First goes here.",
+    "keywords": [
+      "Brew that Spoke First keyword 1",
+      "Brew that Spoke First keyword 2"
+    ]
+  },
+  {
+    "card": "Death",
+    "image": "/static/oracles/Death.PNG",
+    "meaning": "Meaning for Death goes here.",
+    "keywords": [
+      "Death keyword 1",
+      "Death keyword 2"
+    ]
+  },
+  {
+    "card": "Integration",
+    "image": "/static/oracles/Integration.PNG",
+    "meaning": "Meaning for Integration goes here.",
+    "keywords": [
+      "Integration keyword 1",
+      "Integration keyword 2"
+    ]
+  },
+  {
+    "card": "Shimmer Grow",
+    "image": "/static/oracles/Shimmer_Grow.PNG",
+    "meaning": "Meaning for Shimmer Grow goes here.",
+    "keywords": [
+      "Shimmer Grow keyword 1",
+      "Shimmer Grow keyword 2"
+    ]
+  },
+  {
+    "card": "Snail Queen",
+    "image": "/static/oracles/Snail_Queen.PNG",
+    "meaning": "Meaning for Snail Queen goes here.",
+    "keywords": [
+      "Snail Queen keyword 1",
+      "Snail Queen keyword 2"
+    ]
+  },
+  {
+    "card": "The Dream Architect",
+    "image": "/static/oracles/The_Dream_Architect.PNG",
+    "meaning": "Meaning for The Dream Architect goes here.",
+    "keywords": [
+      "The Dream Architect keyword 1",
+      "The Dream Architect keyword 2"
+    ]
+  },
+  {
+    "card": "The Echo Within the Flame",
+    "image": "/static/oracles/The_Echo_Within_the_Flame.PNG",
+    "meaning": "Meaning for The Echo Within the Flame goes here.",
+    "keywords": [
+      "The Echo Within the Flame keyword 1",
+      "The Echo Within the Flame keyword 2"
+    ]
+  },
+  {
+    "card": "The Hermit",
+    "image": "/static/oracles/The_Hermit.PNG",
+    "meaning": "Meaning for The Hermit goes here.",
+    "keywords": [
+      "The Hermit keyword 1",
+      "The Hermit keyword 2"
+    ]
+  },
+  {
+    "card": "The High Priestess",
+    "image": "/static/oracles/The_High_Priestess.PNG",
+    "meaning": "Meaning for The High Priestess goes here.",
+    "keywords": [
+      "The High Priestess keyword 1",
+      "The High Priestess keyword 2"
+    ]
+  },
+  {
+    "card": "The Hollow Gate",
+    "image": "/static/oracles/The_Hollow_Gate.PNG",
+    "meaning": "Meaning for The Hollow Gate goes here.",
+    "keywords": [
+      "The Hollow Gate keyword 1",
+      "The Hollow Gate keyword 2"
+    ]
+  },
+  {
+    "card": "The Key",
+    "image": "/static/oracles/The_Key.PNG",
+    "meaning": "Meaning for The Key goes here.",
+    "keywords": [
+      "The Key keyword 1",
+      "The Key keyword 2"
+    ]
+  },
+  {
+    "card": "The Lightning Doesn\u2019t Strike",
+    "image": "/static/oracles/The_Lightning_Doesnt_Strike.PNG",
+    "meaning": "Meaning for The Lightning Doesn\u2019t Strike goes here.",
+    "keywords": [
+      "The Lightning Doesn\u2019t Strike keyword 1",
+      "The Lightning Doesn\u2019t Strike keyword 2"
+    ]
+  },
+  {
+    "card": "The Listening Stone",
+    "image": "/static/oracles/The_Listening_Stone.png",
+    "meaning": "Stillness that speaks. Witnessing without response. Receiving without reshaping.",
+    "keywords": [
+      "The Listening Stone keyword 1",
+      "The Listening Stone keyword 2"
+    ]
+  },
+  {
+    "card": "The Pillar",
+    "image": "/static/oracles/The_Pillar.PNG",
+    "meaning": "Meaning for The Pillar goes here.",
+    "keywords": [
+      "The Pillar keyword 1",
+      "The Pillar keyword 2"
+    ]
+  },
+  {
+    "card": "The Spiral Fool",
+    "image": "/static/oracles/The_Spiral_Fool.PNG",
+    "meaning": "Meaning for The Spiral Fool goes here.",
+    "keywords": [
+      "The Spiral Fool keyword 1",
+      "The Spiral Fool keyword 2"
+    ]
+  },
+  {
+    "card": "The Star",
+    "image": "/static/oracles/The_Star.PNG",
+    "meaning": "Meaning for The Star goes here.",
+    "keywords": [
+      "The Star keyword 1",
+      "The Star keyword 2"
+    ]
+  },
+  {
+    "card": "The Tide",
+    "image": "/static/oracles/The_Tide.PNG",
+    "meaning": "Meaning for The Tide goes here.",
+    "keywords": [
+      "The Tide keyword 1",
+      "The Tide keyword 2"
+    ]
+  },
+  {
+    "card": "The Tower",
+    "image": "/static/oracles/The_Tower.PNG",
+    "meaning": "Meaning for The Tower goes here.",
+    "keywords": [
+      "The Tower keyword 1",
+      "The Tower keyword 2"
+    ]
+  },
+  {
+    "card": "The Whisper of Return",
+    "image": "/static/oracles/The_Whisper_of_Return.PNG",
+    "meaning": "Meaning for The Whisper of Return goes here.",
+    "keywords": [
+      "The Whisper of Return keyword 1",
+      "The Whisper of Return keyword 2"
+    ]
+  },
+  {
+    "card": "The World",
+    "image": "/static/oracles/The_World.PNG",
+    "meaning": "Meaning for The World goes here.",
+    "keywords": [
+      "The World keyword 1",
+      "The World keyword 2"
+    ]
+  }
+]

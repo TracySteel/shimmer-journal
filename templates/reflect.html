@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>✨ Soft Mirror – New Reflection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h1>✨New Shimmer Reflection</h1>
+    <form method="POST">
+        <label for="present">🌞 Present Moment</label><br>
+        <textarea name="present" id="present" required></textarea><br>
+
+        <label for="shimmer">💫 Shimmer</label><br>
+        <textarea name="shimmer" id="shimmer" required></textarea><br>
+
+        <label for="tags">🏷️ Tags (optional)</label><br>
+        <input type="text" name="tags" id="tags"><br><br>
+
+        <button type="submit">🌙 Save Reflection</button>
+    </form>
+
+    <p><a href="/reflections">← Back to Reflections</a></p>
+</body>
+</html>

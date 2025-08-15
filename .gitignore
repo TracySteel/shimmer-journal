@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+shimmer.db
+.env
+.DS_Store
